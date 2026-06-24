@@ -1,0 +1,6 @@
+{
+  "name": "Lucky's World",
+  "description": "반려견 이탈리안 그레이하운드 럭키(Lucky)를 소개하는 따뜻하고 세련된 감성의 모던한 단일 페이지 웹사이트입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
